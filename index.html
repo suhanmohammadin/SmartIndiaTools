@@ -5,612 +5,584 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#2563eb">
 
+<!-- Google AdSense Account -->
+<meta name="google-adsense-account" content="ca-pub-5188217885189630">
+
 <title>India Smart Tools - Free Online Calculators & Guides</title>
 
-<meta name="description" content="Free online calculators and useful guides for India. Calculate EMI, GST, SIP, FD, loan, salary, percentage, discount, profit, fuel cost, age and more.">
-
-<!--
-Google AdSense:
-After your AdSense account provides your publisher ID,
-add the AdSense code here.
--->
+<meta name="description" content="Free online calculators and useful guides for India. Calculate EMI, GST, SIP, FD, loan, salary, percentage, discount, profit, fuel, age and more.">
 
 <style>
 *{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
+box-sizing:border-box;
+margin:0;
+padding:0;
 }
 
 html{
-    scroll-behavior:smooth;
+scroll-behavior:smooth;
 }
 
 body{
-    font-family:Arial,Helvetica,sans-serif;
-    background:#f8fafc;
-    color:#0f172a;
-    line-height:1.6;
+font-family:Arial,Helvetica,sans-serif;
+background:#f8fafc;
+color:#0f172a;
+line-height:1.6;
 }
 
 a{
-    text-decoration:none;
-    color:inherit;
+text-decoration:none;
+color:inherit;
 }
 
-button,
-input,
-textarea,
-select{
-    font:inherit;
+button,input,textarea,select{
+font:inherit;
 }
 
 button{
-    cursor:pointer;
+cursor:pointer;
 }
 
-/* HEADER */
-
 header{
-    position:sticky;
-    top:0;
-    z-index:1000;
-    background:#fff;
-    border-bottom:1px solid #e2e8f0;
+position:sticky;
+top:0;
+z-index:1000;
+background:#fff;
+border-bottom:1px solid #e2e8f0;
 }
 
 .nav{
-    max-width:1200px;
-    margin:auto;
-    padding:15px 20px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+max-width:1200px;
+margin:auto;
+padding:15px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
 }
 
 .logo{
-    font-size:22px;
-    font-weight:800;
-    color:#2563eb;
+font-size:22px;
+font-weight:800;
+color:#2563eb;
 }
 
 .logo span{
-    color:#0f172a;
+color:#0f172a;
 }
 
 .nav-links{
-    display:flex;
-    gap:22px;
+display:flex;
+gap:22px;
 }
 
 .nav-links a{
-    font-size:14px;
-    font-weight:700;
-    color:#475569;
+font-size:14px;
+font-weight:700;
+color:#475569;
 }
 
 .nav-links a:hover{
-    color:#2563eb;
+color:#2563eb;
 }
 
 .menu-btn{
-    display:none;
-    border:0;
-    background:#eff6ff;
-    color:#2563eb;
-    padding:8px 12px;
-    border-radius:8px;
+display:none;
+border:0;
+background:#eff6ff;
+color:#2563eb;
+padding:8px 12px;
+border-radius:8px;
 }
 
-/* COMMON */
-
 .container{
-    width:100%;
-    max-width:1200px;
-    margin:auto;
-    padding:0 20px;
+width:100%;
+max-width:1200px;
+margin:auto;
+padding:0 20px;
 }
 
 .section{
-    padding:55px 0;
+padding:55px 0;
 }
 
 .section-title{
-    text-align:center;
-    margin-bottom:30px;
+text-align:center;
+margin-bottom:30px;
 }
 
 .section-title h2{
-    font-size:32px;
-    margin-bottom:8px;
+font-size:32px;
+margin-bottom:8px;
 }
 
 .section-title p{
-    color:#64748b;
+color:#64748b;
 }
 
 .ad{
-    max-width:970px;
-    min-height:90px;
-    margin:25px auto;
-    background:#f1f5f9;
-    border:1px dashed #cbd5e1;
-    border-radius:10px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    color:#94a3b8;
-    font-size:12px;
+max-width:970px;
+min-height:90px;
+margin:25px auto;
+background:#f1f5f9;
+border:1px dashed #cbd5e1;
+border-radius:10px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:#94a3b8;
+font-size:12px;
 }
 
-/* HERO */
-
 .hero{
-    padding:70px 20px;
-    text-align:center;
-    background:linear-gradient(135deg,#eff6ff,#fff);
+padding:70px 20px;
+text-align:center;
+background:linear-gradient(135deg,#eff6ff,#fff);
 }
 
 .badge{
-    display:inline-block;
-    padding:7px 14px;
-    background:#dbeafe;
-    color:#1d4ed8;
-    border-radius:30px;
-    font-size:13px;
-    font-weight:700;
+display:inline-block;
+padding:7px 14px;
+background:#dbeafe;
+color:#1d4ed8;
+border-radius:30px;
+font-size:13px;
+font-weight:700;
 }
 
 .hero h1{
-    font-size:48px;
-    line-height:1.15;
-    margin:15px 0;
+font-size:48px;
+line-height:1.15;
+margin:15px 0;
 }
 
 .hero h1 span{
-    color:#2563eb;
+color:#2563eb;
 }
 
 .hero p{
-    max-width:720px;
-    margin:auto;
-    color:#64748b;
-    font-size:18px;
+max-width:720px;
+margin:auto;
+color:#64748b;
+font-size:18px;
 }
 
 .search{
-    max-width:650px;
-    margin:28px auto 0;
+max-width:650px;
+margin:28px auto 0;
 }
 
 .search input{
-    width:100%;
-    padding:16px 18px;
-    border:1px solid #cbd5e1;
-    border-radius:12px;
-    outline:none;
-    background:#fff;
+width:100%;
+padding:16px 18px;
+border:1px solid #cbd5e1;
+border-radius:12px;
+outline:none;
+background:#fff;
 }
 
 .search input:focus{
-    border-color:#2563eb;
+border-color:#2563eb;
 }
 
-/* TOOLS */
-
 .categories{
-    display:flex;
-    gap:9px;
-    overflow-x:auto;
-    margin-bottom:25px;
+display:flex;
+gap:9px;
+overflow-x:auto;
+margin-bottom:25px;
 }
 
 .category{
-    padding:9px 16px;
-    border:1px solid #e2e8f0;
-    border-radius:30px;
-    background:#fff;
-    white-space:nowrap;
-    font-weight:600;
+padding:9px 16px;
+border:1px solid #e2e8f0;
+border-radius:30px;
+background:#fff;
+white-space:nowrap;
+font-weight:600;
 }
 
 .category.active,
 .category:hover{
-    background:#2563eb;
-    color:#fff;
-    border-color:#2563eb;
+background:#2563eb;
+color:#fff;
+border-color:#2563eb;
 }
 
 .tools-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:17px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:17px;
 }
 
 .tool{
-    background:#fff;
-    border:1px solid #e2e8f0;
-    border-radius:15px;
-    padding:21px;
-    transition:.2s;
+background:#fff;
+border:1px solid #e2e8f0;
+border-radius:15px;
+padding:21px;
+transition:.2s;
+cursor:pointer;
 }
 
 .tool:hover{
-    transform:translateY(-3px);
-    box-shadow:0 10px 30px rgba(15,23,42,.08);
-    border-color:#bfdbfe;
+transform:translateY(-3px);
+box-shadow:0 10px 30px rgba(15,23,42,.08);
+border-color:#bfdbfe;
 }
 
 .tool-icon{
-    width:45px;
-    height:45px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:#eff6ff;
-    border-radius:11px;
-    font-size:22px;
-    margin-bottom:13px;
+width:45px;
+height:45px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#eff6ff;
+border-radius:11px;
+font-size:22px;
+margin-bottom:13px;
 }
 
 .tool h3{
-    font-size:17px;
-    margin-bottom:5px;
+font-size:17px;
+margin-bottom:5px;
 }
 
 .tool p{
-    color:#64748b;
-    font-size:13px;
+color:#64748b;
+font-size:13px;
 }
 
-/* CALCULATOR */
-
 .calculator-area{
-    background:#f1f5f9;
+background:#f1f5f9;
 }
 
 .calculator{
-    max-width:800px;
-    margin:auto;
-    background:#fff;
-    border:1px solid #e2e8f0;
-    border-radius:17px;
-    padding:28px;
+max-width:800px;
+margin:auto;
+background:#fff;
+border:1px solid #e2e8f0;
+border-radius:17px;
+padding:28px;
 }
 
 .calc-tabs{
-    display:flex;
-    gap:8px;
-    overflow-x:auto;
-    margin-bottom:25px;
+display:flex;
+gap:8px;
+overflow-x:auto;
+margin-bottom:25px;
 }
 
 .calc-tab{
-    padding:9px 15px;
-    border:1px solid #e2e8f0;
-    background:#fff;
-    border-radius:8px;
-    white-space:nowrap;
+padding:9px 15px;
+border:1px solid #e2e8f0;
+background:#fff;
+border-radius:8px;
+white-space:nowrap;
 }
 
 .calc-tab.active{
-    background:#2563eb;
-    color:#fff;
-    border-color:#2563eb;
+background:#2563eb;
+color:#fff;
+border-color:#2563eb;
 }
 
 .form-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:17px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:17px;
 }
 
 .field label{
-    display:block;
-    font-size:13px;
-    font-weight:700;
-    margin-bottom:6px;
+display:block;
+font-size:13px;
+font-weight:700;
+margin-bottom:6px;
 }
 
 .field input,
 .field textarea,
 .field select{
-    width:100%;
-    padding:12px;
-    border:1px solid #cbd5e1;
-    border-radius:8px;
-    outline:none;
+width:100%;
+padding:12px;
+border:1px solid #cbd5e1;
+border-radius:8px;
+outline:none;
 }
 
 .field input:focus,
 .field textarea:focus{
-    border-color:#2563eb;
+border-color:#2563eb;
 }
 
 .btn{
-    width:100%;
-    border:0;
-    padding:13px;
-    margin-top:18px;
-    border-radius:9px;
-    background:#2563eb;
-    color:#fff;
-    font-weight:700;
+width:100%;
+border:0;
+padding:13px;
+margin-top:18px;
+border-radius:9px;
+background:#2563eb;
+color:#fff;
+font-weight:700;
 }
 
 .btn:hover{
-    background:#1d4ed8;
+background:#1d4ed8;
 }
 
 .secondary{
-    background:#0f172a;
+background:#0f172a;
 }
 
 .result{
-    display:none;
-    margin-top:22px;
-    padding:20px;
-    background:#eff6ff;
-    border-radius:12px;
+display:none;
+margin-top:22px;
+padding:20px;
+background:#eff6ff;
+border-radius:12px;
 }
 
 .result.show{
-    display:block;
+display:block;
 }
 
 .result-main{
-    font-size:27px;
-    font-weight:800;
-    color:#1d4ed8;
-    margin-bottom:12px;
+font-size:27px;
+font-weight:800;
+color:#1d4ed8;
+margin-bottom:12px;
 }
 
 .result-row{
-    display:flex;
-    justify-content:space-between;
-    gap:15px;
-    border-bottom:1px solid #dbeafe;
-    padding:7px 0;
-    font-size:14px;
+display:flex;
+justify-content:space-between;
+gap:15px;
+border-bottom:1px solid #dbeafe;
+padding:7px 0;
+font-size:14px;
 }
 
-/* GUIDES */
-
 .guides{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:18px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
 }
 
 .guide{
-    background:#fff;
-    border:1px solid #e2e8f0;
-    border-radius:15px;
-    padding:22px;
+background:#fff;
+border:1px solid #e2e8f0;
+border-radius:15px;
+padding:22px;
+cursor:pointer;
 }
 
 .guide-icon{
-    font-size:34px;
-    margin-bottom:12px;
+font-size:34px;
+margin-bottom:12px;
 }
 
 .guide small{
-    color:#2563eb;
-    font-weight:700;
+color:#2563eb;
+font-weight:700;
 }
 
 .guide h3{
-    margin:7px 0;
+margin:7px 0;
 }
 
 .guide p{
-    color:#64748b;
-    font-size:14px;
+color:#64748b;
+font-size:14px;
 }
 
-/* ARTICLE */
-
 .article{
-    max-width:850px;
-    margin:auto;
+max-width:850px;
+margin:auto;
 }
 
 .article h1{
-    font-size:38px;
-    margin-bottom:12px;
+font-size:38px;
+margin-bottom:12px;
 }
 
 .article h2{
-    font-size:25px;
-    margin:30px 0 10px;
+font-size:25px;
+margin:30px 0 10px;
 }
 
 .article h3{
-    margin:22px 0 8px;
+margin:22px 0 8px;
 }
 
 .article p{
-    color:#475569;
-    margin-bottom:14px;
+color:#475569;
+margin-bottom:14px;
 }
 
 .article ul,
 .article ol{
-    padding-left:22px;
-    color:#475569;
-    margin-bottom:15px;
+padding-left:22px;
+color:#475569;
+margin-bottom:15px;
 }
 
-/* FAQ */
-
 .faq{
-    max-width:850px;
-    margin:auto;
+max-width:850px;
+margin:auto;
 }
 
 .faq-item{
-    background:#fff;
-    border:1px solid #e2e8f0;
-    border-radius:10px;
-    margin-bottom:10px;
-    overflow:hidden;
+background:#fff;
+border:1px solid #e2e8f0;
+border-radius:10px;
+margin-bottom:10px;
+overflow:hidden;
 }
 
 .faq-question{
-    width:100%;
-    border:0;
-    background:#fff;
-    padding:16px;
-    display:flex;
-    justify-content:space-between;
-    text-align:left;
-    font-weight:700;
+width:100%;
+border:0;
+background:#fff;
+padding:16px;
+display:flex;
+justify-content:space-between;
+text-align:left;
+font-weight:700;
 }
 
 .faq-answer{
-    display:none;
-    padding:0 16px 16px;
-    color:#64748b;
-    font-size:14px;
+display:none;
+padding:0 16px 16px;
+color:#64748b;
+font-size:14px;
 }
 
 .faq-item.open .faq-answer{
-    display:block;
+display:block;
 }
 
-/* PAGES */
-
 .page{
-    display:none;
+display:none;
 }
 
 .page.active{
-    display:block;
+display:block;
 }
-
-/* QR */
 
 .qr-output{
-    display:flex;
-    justify-content:center;
-    margin:25px 0;
+display:flex;
+justify-content:center;
+margin:25px 0;
 }
 
-/* FOOTER */
-
 footer{
-    margin-top:40px;
-    padding:50px 20px 25px;
-    background:#0f172a;
-    color:#cbd5e1;
+margin-top:40px;
+padding:50px 20px 25px;
+background:#0f172a;
+color:#cbd5e1;
 }
 
 .footer-grid{
-    max-width:1200px;
-    margin:auto;
-    display:grid;
-    grid-template-columns:2fr 1fr 1fr 1fr;
-    gap:30px;
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:30px;
 }
 
 .footer-grid h4{
-    color:#fff;
-    margin-bottom:12px;
+color:#fff;
+margin-bottom:12px;
 }
 
 .footer-grid a{
-    display:block;
-    color:#94a3b8;
-    margin:7px 0;
-    font-size:14px;
+display:block;
+color:#94a3b8;
+margin:7px 0;
+font-size:14px;
 }
 
 .footer-grid a:hover{
-    color:#fff;
+color:#fff;
 }
 
 .footer-bottom{
-    max-width:1200px;
-    margin:30px auto 0;
-    padding-top:18px;
-    border-top:1px solid #334155;
-    text-align:center;
-    color:#64748b;
-    font-size:12px;
+max-width:1200px;
+margin:30px auto 0;
+padding-top:18px;
+border-top:1px solid #334155;
+text-align:center;
+color:#64748b;
+font-size:12px;
 }
-
-/* MOBILE */
 
 @media(max-width:900px){
 
-    .tools-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
+.tools-grid{
+grid-template-columns:repeat(2,1fr);
+}
 
-    .guides{
-        grid-template-columns:1fr 1fr;
-    }
+.guides{
+grid-template-columns:1fr 1fr;
+}
 
-    .footer-grid{
-        grid-template-columns:1fr 1fr;
-    }
+.footer-grid{
+grid-template-columns:1fr 1fr;
+}
+
 }
 
 @media(max-width:650px){
 
-    .nav-links{
-        display:none;
-        position:absolute;
-        top:60px;
-        left:0;
-        right:0;
-        background:#fff;
-        flex-direction:column;
-        padding:15px 20px;
-        border-bottom:1px solid #e2e8f0;
-    }
+.nav-links{
+display:none;
+position:absolute;
+top:60px;
+left:0;
+right:0;
+background:#fff;
+flex-direction:column;
+padding:15px 20px;
+border-bottom:1px solid #e2e8f0;
+}
 
-    .nav-links.open{
-        display:flex;
-    }
+.nav-links.open{
+display:flex;
+}
 
-    .menu-btn{
-        display:block;
-    }
+.menu-btn{
+display:block;
+}
 
-    .hero{
-        padding:48px 18px;
-    }
+.hero{
+padding:48px 18px;
+}
 
-    .hero h1{
-        font-size:35px;
-    }
+.hero h1{
+font-size:35px;
+}
 
-    .hero p{
-        font-size:16px;
-    }
+.hero p{
+font-size:16px;
+}
 
-    .tools-grid,
-    .guides,
-    .form-grid,
-    .footer-grid{
-        grid-template-columns:1fr;
-    }
+.tools-grid,
+.guides,
+.form-grid,
+.footer-grid{
+grid-template-columns:1fr;
+}
 
-    .calculator{
-        padding:19px;
-    }
+.calculator{
+padding:19px;
+}
 
-    .article h1{
-        font-size:30px;
-    }
+.article h1{
+font-size:30px;
+}
+
 }
 </style>
 </head>
 
 <body>
-
-<!-- HEADER -->
 
 <header>
 
@@ -624,21 +596,13 @@ India<span>SmartTools</span>
 
 <a href="#" onclick="showPage('home')">Home</a>
 
-<a href="#tools" onclick="showPage('home')">
-Tools
-</a>
+<a href="#tools" onclick="showPage('home')">Tools</a>
 
-<a href="#guides" onclick="showPage('home')">
-Guides
-</a>
+<a href="#guides" onclick="showPage('home')">Guides</a>
 
-<a href="#" onclick="showPage('about')">
-About
-</a>
+<a href="#" onclick="showPage('about')">About</a>
 
-<a href="#" onclick="showPage('contact')">
-Contact
-</a>
+<a href="#" onclick="showPage('contact')">Contact</a>
 
 </div>
 
@@ -648,8 +612,6 @@ Contact
 
 </header>
 
-
-<!-- HOME -->
 
 <section id="home" class="page active">
 
@@ -695,8 +657,6 @@ Advertisement
 </div>
 
 
-<!-- TOOLS -->
-
 <section class="section" id="tools">
 
 <div class="container">
@@ -737,7 +697,7 @@ Daily
 </div>
 
 
-<div class="tools-grid" id="toolsGrid">
+<div class="tools-grid">
 
 
 <div class="tool"
@@ -789,7 +749,7 @@ Estimate SIP investment returns.
 
 
 <div class="tool"
-data-name="fd calculator fixed deposit"
+data-name="fd calculator"
 data-category="finance"
 onclick="openTool('fd')">
 
@@ -885,7 +845,7 @@ Calculate profit and margin.
 
 
 <div class="tool"
-data-name="fuel calculator petrol diesel fuel cost"
+data-name="fuel calculator"
 data-category="daily"
 onclick="openTool('fuel')">
 
@@ -917,7 +877,7 @@ Calculate exact age.
 
 
 <div class="tool"
-data-name="date calculator date difference"
+data-name="date calculator"
 data-category="daily"
 onclick="openTool('date')">
 
@@ -949,7 +909,7 @@ Estimate future purchasing value.
 
 
 <div class="tool"
-data-name="qr code generator qr"
+data-name="qr code generator"
 data-category="business"
 onclick="openTool('qr')">
 
@@ -980,8 +940,6 @@ Advertisement
 </div>
 
 
-<!-- GUIDES -->
-
 <section class="section" id="guides">
 
 <div class="container">
@@ -991,7 +949,7 @@ Advertisement
 <h2>Helpful Guides</h2>
 
 <p>
-Original, easy-to-understand educational content.
+Easy-to-understand educational content.
 </p>
 
 </div>
@@ -1007,9 +965,7 @@ onclick="showGuide('emiGuide')">
 
 <small>FINANCE</small>
 
-<h3>
-How EMI Is Calculated
-</h3>
+<h3>How EMI Is Calculated</h3>
 
 <p>
 Understand loan EMI, interest and principal.
@@ -1025,9 +981,7 @@ onclick="showGuide('gstGuide')">
 
 <small>BUSINESS</small>
 
-<h3>
-GST Explained for Beginners
-</h3>
+<h3>GST Explained for Beginners</h3>
 
 <p>
 Learn how GST calculations work.
@@ -1043,9 +997,7 @@ onclick="showGuide('sipGuide')">
 
 <small>INVESTING</small>
 
-<h3>
-SIP Basics for Beginners
-</h3>
+<h3>SIP Basics for Beginners</h3>
 
 <p>
 Understand SIP and compounding.
@@ -1061,9 +1013,7 @@ onclick="showGuide('fdGuide')">
 
 <small>SAVINGS</small>
 
-<h3>
-Fixed Deposit Basics
-</h3>
+<h3>Fixed Deposit Basics</h3>
 
 <p>
 Understand FD maturity calculations.
@@ -1079,9 +1029,7 @@ onclick="showGuide('profitGuide')">
 
 <small>BUSINESS</small>
 
-<h3>
-Understanding Profit Margin
-</h3>
+<h3>Understanding Profit Margin</h3>
 
 <p>
 Learn profit and margin calculations.
@@ -1097,9 +1045,7 @@ onclick="showGuide('fuelGuide')">
 
 <small>DAILY</small>
 
-<h3>
-How Fuel Cost Is Calculated
-</h3>
+<h3>How Fuel Cost Is Calculated</h3>
 
 <p>
 Estimate fuel required for a trip.
@@ -1115,17 +1061,13 @@ Estimate fuel required for a trip.
 </section>
 
 
-<!-- ABOUT PREVIEW -->
-
 <section class="section">
 
 <div class="container">
 
 <div class="article">
 
-<h2>
-About India Smart Tools
-</h2>
+<h2>About India Smart Tools</h2>
 
 <p>
 India Smart Tools is an independent website providing free
@@ -1133,9 +1075,7 @@ calculators, practical digital tools and educational guides.
 Our goal is to make common calculations easier to understand.
 </p>
 
-<h2>
-Important Information
-</h2>
+<h2>Important Information</h2>
 
 <p>
 Calculator results are estimates for general informational
@@ -1151,17 +1091,13 @@ circumstances.
 </section>
 
 
-<!-- FAQ -->
-
 <section class="section">
 
 <div class="container">
 
 <div class="section-title">
 
-<h2>
-Frequently Asked Questions
-</h2>
+<h2>Frequently Asked Questions</h2>
 
 </div>
 
@@ -1174,9 +1110,7 @@ Frequently Asked Questions
 <button class="faq-question"
 onclick="toggleFAQ(this)">
 
-<span>
-Are the calculators free?
-</span>
+<span>Are the calculators free?</span>
 
 <span>+</span>
 
@@ -1197,9 +1131,7 @@ informational use.
 <button class="faq-question"
 onclick="toggleFAQ(this)">
 
-<span>
-Are calculator results guaranteed?
-</span>
+<span>Are calculator results guaranteed?</span>
 
 <span>+</span>
 
@@ -1208,8 +1140,7 @@ Are calculator results guaranteed?
 <div class="faq-answer">
 
 No. Calculator results are estimates. Actual results can
-differ because of rates, fees, taxes, rounding and other
-conditions.
+differ because of rates, fees, taxes and other conditions.
 
 </div>
 
@@ -1221,9 +1152,7 @@ conditions.
 <button class="faq-question"
 onclick="toggleFAQ(this)">
 
-<span>
-Does India Smart Tools provide financial advice?
-</span>
+<span>Does India Smart Tools provide financial advice?</span>
 
 <span>+</span>
 
@@ -1244,9 +1173,7 @@ educational and informational purposes.
 <button class="faq-question"
 onclick="toggleFAQ(this)">
 
-<span>
-Can I use these tools for my business?
-</span>
+<span>Can I use these tools for my business?</span>
 
 <span>+</span>
 
@@ -1271,8 +1198,6 @@ tools can be useful for individuals and small businesses.
 </section>
 
 
-<!-- CALCULATOR PAGE -->
-
 <section id="calculatorPage" class="page section">
 
 <div class="container">
@@ -1281,9 +1206,7 @@ tools can be useful for individuals and small businesses.
 
 <div class="section-title">
 
-<h2 id="calculatorTitle">
-EMI Calculator
-</h2>
+<h2 id="calculatorTitle">EMI Calculator</h2>
 
 <p id="calculatorDescription">
 Calculate your monthly loan EMI.
@@ -1294,7 +1217,7 @@ Calculate your monthly loan EMI.
 
 <div class="calc-tabs">
 
-<button class="calc-tab active"
+<button class="calc-tab"
 onclick="openTool('emi')">
 EMI
 </button>
@@ -1324,9 +1247,7 @@ Percentage
 
 <div id="calculatorForm"></div>
 
-<div id="calculatorResult"
-class="result">
-</div>
+<div id="calculatorResult" class="result"></div>
 
 </div>
 
@@ -1335,21 +1256,16 @@ class="result">
 Advertisement
 </div>
 
-
 <div class="article">
 
-<h2>
-About this calculator
-</h2>
+<h2>About this calculator</h2>
 
-<p id="calculatorArticle">
-This calculator provides an estimate based on the
-information entered by the user.
+<p>
+This calculator provides an estimate based on the information
+entered by the user.
 </p>
 
-<h2>
-Important Note
-</h2>
+<h2>Important Note</h2>
 
 <p>
 These calculations are intended for general informational
@@ -1364,87 +1280,16 @@ rates, fees, taxes, policies and individual circumstances.
 </section>
 
 
-<!-- QR PAGE -->
-
-<section id="qrPage" class="page section">
-
-<div class="container">
-
-<div class="calculator">
-
-<div class="section-title">
-
-<h2>
-QR Code Generator
-</h2>
-
-<p>
-Create a QR code from text or a website URL.
-</p>
-
-</div>
-
-
-<div class="field">
-
-<label>
-Text or Website URL
-</label>
-
-<input
-id="qrText"
-placeholder="https://example.com">
-
-</div>
-
-
-<button
-class="btn"
-onclick="generateQR()">
-
-Generate QR Code
-
-</button>
-
-
-<div
-id="qrOutput"
-class="qr-output">
-</div>
-
-
-<button
-class="btn secondary"
-onclick="downloadQR()">
-
-Download QR Code
-
-</button>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- GUIDE PAGE -->
-
 <section id="guidePage" class="page section">
 
 <div class="container">
 
-<article
-id="guideContent"
-class="article">
-</article>
+<article id="guideContent" class="article"></article>
 
 </div>
 
 </section>
 
-
-<!-- ABOUT -->
 
 <section id="about" class="page section">
 
@@ -1452,9 +1297,7 @@ class="article">
 
 <article class="article">
 
-<h1>
-About India Smart Tools
-</h1>
+<h1>About India Smart Tools</h1>
 
 <p>
 India Smart Tools is an independent online platform created
@@ -1462,9 +1305,7 @@ to provide simple calculators, practical digital tools and
 easy-to-understand educational information.
 </p>
 
-<h2>
-Our Mission
-</h2>
+<h2>Our Mission</h2>
 
 <p>
 Our mission is to make everyday calculations easier.
@@ -1472,18 +1313,14 @@ We want users to find useful tools without complicated
 interfaces or unnecessary steps.
 </p>
 
-<h2>
-Independent Website
-</h2>
+<h2>Independent Website</h2>
 
 <p>
 India Smart Tools is not a bank, government department,
 financial institution, tax authority or investment adviser.
 </p>
 
-<h2>
-Accuracy
-</h2>
+<h2>Accuracy</h2>
 
 <p>
 We aim to provide useful calculations and information.
@@ -1499,8 +1336,6 @@ with the relevant official or professional source.
 </section>
 
 
-<!-- CONTACT -->
-
 <section id="contact" class="page section">
 
 <div class="container">
@@ -1509,22 +1344,16 @@ with the relevant official or professional source.
 
 <div class="section-title">
 
-<h2>
-Contact Us
-</h2>
+<h2>Contact Us</h2>
 
-<p>
-Send us your feedback or questions.
-</p>
+<p>Send us your feedback or questions.</p>
 
 </div>
 
 
 <div class="field">
 
-<label>
-Your Name
-</label>
+<label>Your Name</label>
 
 <input
 id="contactName"
@@ -1533,15 +1362,11 @@ placeholder="Your name">
 
 </div>
 
-
 <br>
-
 
 <div class="field">
 
-<label>
-Email Address
-</label>
+<label>Email Address</label>
 
 <input
 id="contactEmail"
@@ -1550,15 +1375,11 @@ placeholder="you@example.com">
 
 </div>
 
-
 <br>
-
 
 <div class="field">
 
-<label>
-Message
-</label>
+<label>Message</label>
 
 <textarea
 id="contactMessage"
@@ -1583,17 +1404,13 @@ Send Message
 </section>
 
 
-<!-- PRIVACY -->
-
 <section id="privacy" class="page section">
 
 <div class="container">
 
 <article class="article">
 
-<h1>
-Privacy Policy
-</h1>
+<h1>Privacy Policy</h1>
 
 <p>
 Your privacy is important to us. This Privacy Policy explains
@@ -1601,9 +1418,7 @@ how India Smart Tools handles information when you use the
 website.
 </p>
 
-<h2>
-Information We Collect
-</h2>
+<h2>Information We Collect</h2>
 
 <p>
 Most calculators can be used without creating an account.
@@ -1611,18 +1426,14 @@ Information entered into a calculator is normally used to
 perform the requested calculation.
 </p>
 
-<h2>
-Cookies
-</h2>
+<h2>Cookies</h2>
 
 <p>
 This website may use cookies and similar technologies for
 functionality, analytics and advertising purposes.
 </p>
 
-<h2>
-Advertising
-</h2>
+<h2>Advertising</h2>
 
 <p>
 If advertising services such as Google AdSense are enabled,
@@ -1630,9 +1441,7 @@ third-party advertising providers may use cookies or similar
 technologies according to their applicable policies.
 </p>
 
-<h2>
-Third-Party Services
-</h2>
+<h2>Third-Party Services</h2>
 
 <p>
 Third-party services may have their own privacy policies.
@@ -1640,9 +1449,7 @@ Users should review those policies when interacting with
 external services.
 </p>
 
-<h2>
-Contact
-</h2>
+<h2>Contact</h2>
 
 <p>
 If you have questions regarding this Privacy Policy, contact
@@ -1656,30 +1463,22 @@ us through the Contact page.
 </section>
 
 
-<!-- TERMS -->
-
 <section id="terms" class="page section">
 
 <div class="container">
 
 <article class="article">
 
-<h1>
-Terms of Use
-</h1>
+<h1>Terms of Use</h1>
 
-<h2>
-Use of Website
-</h2>
+<h2>Use of Website</h2>
 
 <p>
 By using India Smart Tools, you agree to use the website
 responsibly and according to applicable laws.
 </p>
 
-<h2>
-Calculator Results
-</h2>
+<h2>Calculator Results</h2>
 
 <p>
 Calculators provide estimates for general informational
@@ -1687,9 +1486,7 @@ purposes. Results should not be treated as guaranteed
 financial, tax or investment outcomes.
 </p>
 
-<h2>
-External Links
-</h2>
+<h2>External Links</h2>
 
 <p>
 External websites may have their own terms and privacy
@@ -1704,17 +1501,13 @@ content or availability of external websites.
 </section>
 
 
-<!-- DISCLAIMER -->
-
 <section id="disclaimer" class="page section">
 
 <div class="container">
 
 <article class="article">
 
-<h1>
-Disclaimer
-</h1>
+<h1>Disclaimer</h1>
 
 <p>
 India Smart Tools provides calculators and educational
@@ -1746,17 +1539,13 @@ investment advice.
 </section>
 
 
-<!-- FOOTER -->
-
 <footer>
 
 <div class="footer-grid">
 
 <div>
 
-<h4>
-IndiaSmartTools
-</h4>
+<h4>IndiaSmartTools</h4>
 
 <p>
 Free calculators, practical tools and easy-to-understand
@@ -1768,9 +1557,7 @@ guides for everyday users in India.
 
 <div>
 
-<h4>
-Tools
-</h4>
+<h4>Tools</h4>
 
 <a href="#tools" onclick="showPage('home')">
 Calculators
@@ -1793,9 +1580,7 @@ SIP Calculator
 
 <div>
 
-<h4>
-Company
-</h4>
+<h4>Company</h4>
 
 <a href="#" onclick="showPage('about')">
 About Us
@@ -1810,9 +1595,7 @@ Contact
 
 <div>
 
-<h4>
-Legal
-</h4>
+<h4>Legal</h4>
 
 <a href="#" onclick="showPage('privacy')">
 Privacy Policy
@@ -1840,14 +1623,12 @@ Disclaimer
 </footer>
 
 
-<!-- QR LIBRARY -->
+<!-- QR CODE LIBRARY -->
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
 
 <script>
-
-/* NAVIGATION */
 
 function toggleMenu(){
 
@@ -1868,7 +1649,6 @@ page.classList.remove("active");
 
 });
 
-
 const page=document.getElementById(id);
 
 if(page){
@@ -1876,7 +1656,6 @@ if(page){
 page.classList.add("active");
 
 }
-
 
 document
 .getElementById("navLinks")
@@ -1890,15 +1669,11 @@ behavior:"smooth"
 }
 
 
-/* SEARCH */
-
 function searchTools(){
 
 const value=
-document
-.getElementById("search")
-.value
-.toLowerCase();
+document.getElementById("search")
+.value.toLowerCase();
 
 document
 .querySelectorAll(".tool")
@@ -1908,16 +1683,12 @@ const name=
 tool.dataset.name.toLowerCase();
 
 tool.style.display=
-name.includes(value)
-?""
-:"none";
+name.includes(value) ? "" : "none";
 
 });
 
 }
 
-
-/* CATEGORY */
 
 function filterCategory(category,button){
 
@@ -1953,8 +1724,6 @@ tool.style.display="none";
 }
 
 
-/* MONEY */
-
 function money(value){
 
 return new Intl.NumberFormat(
@@ -1968,8 +1737,6 @@ maximumFractionDigits:2
 
 }
 
-
-/* RESULT */
 
 function result(title,main,rows){
 
@@ -2004,33 +1771,22 @@ box.classList.add("show");
 }
 
 
-/* TOOL OPEN */
-
 function openTool(type){
 
 showPage("calculatorPage");
 
 const title=
-document.getElementById(
-"calculatorTitle"
-);
+document.getElementById("calculatorTitle");
 
 const desc=
-document.getElementById(
-"calculatorDescription"
-);
+document.getElementById("calculatorDescription");
 
 const form=
-document.getElementById(
-"calculatorForm"
-);
+document.getElementById("calculatorForm");
 
 document
-.getElementById(
-"calculatorResult"
-)
+.getElementById("calculatorResult")
 .classList.remove("show");
-
 
 let html="";
 
@@ -2051,9 +1807,7 @@ html=`
 
 <div class="field">
 
-<label>
-Loan Amount (₹)
-</label>
+<label>Loan Amount (₹)</label>
 
 <input
 id="amount"
@@ -2062,12 +1816,9 @@ placeholder="500000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Interest Rate (% per year)
-</label>
+<label>Interest Rate (% per year)</label>
 
 <input
 id="rate"
@@ -2077,12 +1828,9 @@ placeholder="10">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Loan Tenure (Years)
-</label>
+<label>Loan Tenure (Years)</label>
 
 <input
 id="years"
@@ -2093,7 +1841,6 @@ placeholder="5">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateEMI()">
@@ -2101,7 +1848,6 @@ onclick="calculateEMI()">
 Calculate EMI
 
 </button>
-
 `;
 
 }
@@ -2109,8 +1855,7 @@ Calculate EMI
 
 else if(type==="gst"){
 
-title.textContent=
-"GST Calculator";
+title.textContent="GST Calculator";
 
 desc.textContent=
 "Calculate GST amount and final price.";
@@ -2121,9 +1866,7 @@ html=`
 
 <div class="field">
 
-<label>
-Amount (₹)
-</label>
+<label>Amount (₹)</label>
 
 <input
 id="amount"
@@ -2132,12 +1875,9 @@ placeholder="10000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-GST Rate (%)
-</label>
+<label>GST Rate (%)</label>
 
 <input
 id="rate"
@@ -2148,7 +1888,6 @@ placeholder="18">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateGST()">
@@ -2156,7 +1895,6 @@ onclick="calculateGST()">
 Calculate GST
 
 </button>
-
 `;
 
 }
@@ -2164,8 +1902,7 @@ Calculate GST
 
 else if(type==="sip"){
 
-title.textContent=
-"SIP Calculator";
+title.textContent="SIP Calculator";
 
 desc.textContent=
 "Estimate SIP investment value.";
@@ -2176,9 +1913,7 @@ html=`
 
 <div class="field">
 
-<label>
-Monthly Investment (₹)
-</label>
+<label>Monthly Investment (₹)</label>
 
 <input
 id="amount"
@@ -2187,12 +1922,9 @@ placeholder="5000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Expected Return (% per year)
-</label>
+<label>Expected Return (% per year)</label>
 
 <input
 id="rate"
@@ -2202,12 +1934,9 @@ placeholder="12">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Investment Period (Years)
-</label>
+<label>Investment Period (Years)</label>
 
 <input
 id="years"
@@ -2218,7 +1947,6 @@ placeholder="10">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateSIP()">
@@ -2226,7 +1954,6 @@ onclick="calculateSIP()">
 Calculate SIP
 
 </button>
-
 `;
 
 }
@@ -2234,8 +1961,7 @@ Calculate SIP
 
 else if(type==="fd"){
 
-title.textContent=
-"FD Calculator";
+title.textContent="FD Calculator";
 
 desc.textContent=
 "Estimate fixed deposit maturity.";
@@ -2246,9 +1972,7 @@ html=`
 
 <div class="field">
 
-<label>
-Deposit Amount (₹)
-</label>
+<label>Deposit Amount (₹)</label>
 
 <input
 id="amount"
@@ -2257,12 +1981,9 @@ placeholder="100000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Interest Rate (%)
-</label>
+<label>Interest Rate (%)</label>
 
 <input
 id="rate"
@@ -2272,12 +1993,9 @@ placeholder="7">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Period (Years)
-</label>
+<label>Period (Years)</label>
 
 <input
 id="years"
@@ -2288,7 +2006,6 @@ placeholder="5">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateFD()">
@@ -2296,7 +2013,6 @@ onclick="calculateFD()">
 Calculate FD
 
 </button>
-
 `;
 
 }
@@ -2304,8 +2020,7 @@ Calculate FD
 
 else if(type==="percentage"){
 
-title.textContent=
-"Percentage Calculator";
+title.textContent="Percentage Calculator";
 
 desc.textContent=
 "Calculate a percentage of a number.";
@@ -2316,9 +2031,7 @@ html=`
 
 <div class="field">
 
-<label>
-Number
-</label>
+<label>Number</label>
 
 <input
 id="amount"
@@ -2327,12 +2040,9 @@ placeholder="500">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Percentage (%)
-</label>
+<label>Percentage (%)</label>
 
 <input
 id="rate"
@@ -2343,7 +2053,6 @@ placeholder="20">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculatePercentage()">
@@ -2351,7 +2060,6 @@ onclick="calculatePercentage()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2359,8 +2067,7 @@ Calculate
 
 else if(type==="discount"){
 
-title.textContent=
-"Discount Calculator";
+title.textContent="Discount Calculator";
 
 desc.textContent=
 "Calculate discount and final price.";
@@ -2371,9 +2078,7 @@ html=`
 
 <div class="field">
 
-<label>
-Original Price (₹)
-</label>
+<label>Original Price (₹)</label>
 
 <input
 id="amount"
@@ -2382,12 +2087,9 @@ placeholder="1000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Discount (%)
-</label>
+<label>Discount (%)</label>
 
 <input
 id="rate"
@@ -2398,7 +2100,6 @@ placeholder="20">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateDiscount()">
@@ -2406,7 +2107,6 @@ onclick="calculateDiscount()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2414,8 +2114,7 @@ Calculate
 
 else if(type==="profit"){
 
-title.textContent=
-"Profit Calculator";
+title.textContent="Profit Calculator";
 
 desc.textContent=
 "Calculate profit and profit margin.";
@@ -2426,9 +2125,7 @@ html=`
 
 <div class="field">
 
-<label>
-Cost Price (₹)
-</label>
+<label>Cost Price (₹)</label>
 
 <input
 id="amount"
@@ -2437,12 +2134,9 @@ placeholder="500">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Selling Price (₹)
-</label>
+<label>Selling Price (₹)</label>
 
 <input
 id="rate"
@@ -2453,7 +2147,6 @@ placeholder="700">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateProfit()">
@@ -2461,7 +2154,6 @@ onclick="calculateProfit()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2469,8 +2161,7 @@ Calculate
 
 else if(type==="fuel"){
 
-title.textContent=
-"Fuel Cost Calculator";
+title.textContent="Fuel Cost Calculator";
 
 desc.textContent=
 "Estimate fuel cost for your journey.";
@@ -2481,9 +2172,7 @@ html=`
 
 <div class="field">
 
-<label>
-Distance (KM)
-</label>
+<label>Distance (KM)</label>
 
 <input
 id="amount"
@@ -2492,12 +2181,9 @@ placeholder="300">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Mileage (KM/L)
-</label>
+<label>Mileage (KM/L)</label>
 
 <input
 id="rate"
@@ -2506,12 +2192,9 @@ placeholder="15">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Fuel Price (₹/L)
-</label>
+<label>Fuel Price (₹/L)</label>
 
 <input
 id="years"
@@ -2522,7 +2205,6 @@ placeholder="100">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateFuel()">
@@ -2530,7 +2212,6 @@ onclick="calculateFuel()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2538,26 +2219,22 @@ Calculate
 
 else if(type==="age"){
 
-title.textContent=
-"Age Calculator";
+title.textContent="Age Calculator";
 
 desc.textContent=
-"Calculate your age.";
+"Calculate your exact age.";
 
 html=`
 
 <div class="field">
 
-<label>
-Date of Birth
-</label>
+<label>Date of Birth</label>
 
 <input
 id="dob"
 type="date">
 
 </div>
-
 
 <button
 class="btn"
@@ -2566,7 +2243,6 @@ onclick="calculateAge()">
 Calculate Age
 
 </button>
-
 `;
 
 }
@@ -2574,8 +2250,7 @@ Calculate Age
 
 else if(type==="date"){
 
-title.textContent=
-"Date Difference Calculator";
+title.textContent="Date Difference Calculator";
 
 desc.textContent=
 "Calculate the number of days between two dates.";
@@ -2586,9 +2261,7 @@ html=`
 
 <div class="field">
 
-<label>
-Start Date
-</label>
+<label>Start Date</label>
 
 <input
 id="date1"
@@ -2596,12 +2269,9 @@ type="date">
 
 </div>
 
-
 <div class="field">
 
-<label>
-End Date
-</label>
+<label>End Date</label>
 
 <input
 id="date2"
@@ -2611,7 +2281,6 @@ type="date">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateDate()">
@@ -2619,7 +2288,6 @@ onclick="calculateDate()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2627,8 +2295,7 @@ Calculate
 
 else if(type==="inflation"){
 
-title.textContent=
-"Inflation Calculator";
+title.textContent="Inflation Calculator";
 
 desc.textContent=
 "Estimate future value after inflation.";
@@ -2639,9 +2306,7 @@ html=`
 
 <div class="field">
 
-<label>
-Current Amount (₹)
-</label>
+<label>Current Amount (₹)</label>
 
 <input
 id="amount"
@@ -2650,12 +2315,9 @@ placeholder="100000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Inflation Rate (%)
-</label>
+<label>Inflation Rate (%)</label>
 
 <input
 id="rate"
@@ -2664,12 +2326,9 @@ placeholder="6">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Years
-</label>
+<label>Years</label>
 
 <input
 id="years"
@@ -2680,7 +2339,6 @@ placeholder="10">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateInflation()">
@@ -2688,7 +2346,6 @@ onclick="calculateInflation()">
 Calculate
 
 </button>
-
 `;
 
 }
@@ -2696,8 +2353,7 @@ Calculate
 
 else if(type==="salary"){
 
-title.textContent=
-"Salary Calculator";
+title.textContent="Salary Calculator";
 
 desc.textContent=
 "Estimate annual and monthly take-home salary.";
@@ -2708,9 +2364,7 @@ html=`
 
 <div class="field">
 
-<label>
-Annual Salary (₹)
-</label>
+<label>Annual Salary (₹)</label>
 
 <input
 id="amount"
@@ -2719,12 +2373,9 @@ placeholder="600000">
 
 </div>
 
-
 <div class="field">
 
-<label>
-Estimated Deductions (%)
-</label>
+<label>Estimated Deductions (%)</label>
 
 <input
 id="rate"
@@ -2735,7 +2386,6 @@ placeholder="10">
 
 </div>
 
-
 <button
 class="btn"
 onclick="calculateSalary()">
@@ -2743,46 +2393,83 @@ onclick="calculateSalary()">
 Calculate
 
 </button>
-
 `;
 
 }
 
+
+else if(type==="qr"){
+
+showPage("calculatorPage");
+
+title.textContent="QR Code Generator";
+
+desc.textContent=
+"Create a QR code from text or a website URL.";
+
+html=`
+
+<div class="field">
+
+<label>Text or Website URL</label>
+
+<input
+id="qrText"
+placeholder="https://example.com">
+
+</div>
+
+<button
+class="btn"
+onclick="generateQR()">
+
+Generate QR Code
+
+</button>
+
+<div
+id="qrOutput"
+class="qr-output">
+</div>
+
+<button
+class="btn secondary"
+onclick="downloadQR()">
+
+Download QR Code
+
+</button>
+`;
+
+}
 
 form.innerHTML=html;
 
 }
 
 
-/* EMI */
-
 function calculateEMI(){
 
-const p=
-parseFloat(
+const p=parseFloat(
 document.getElementById("amount").value
 );
 
-const annual=
-parseFloat(
+const annual=parseFloat(
 document.getElementById("rate").value
 );
 
-const years=
-parseFloat(
+const years=parseFloat(
 document.getElementById("years").value
 );
 
 if(!(p>0&&annual>=0&&years>0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
 const r=annual/1200;
-
 const n=years*12;
 
 let emi;
@@ -2795,9 +2482,7 @@ emi=p/n;
 
 emi=
 p*r*Math.pow(1+r,n)/
-(
-Math.pow(1+r,n)-1
-);
+(Math.pow(1+r,n)-1);
 
 }
 
@@ -2816,30 +2501,24 @@ money(emi),
 }
 
 
-/* GST */
-
 function calculateGST(){
 
-const amount=
-parseFloat(
+const amount=parseFloat(
 document.getElementById("amount").value
 );
 
-const rate=
-parseFloat(
+const rate=parseFloat(
 document.getElementById("rate").value
 );
 
 if(!(amount>=0&&rate>=0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
-const gst=
-amount*rate/100;
+const gst=amount*rate/100;
 
 result(
 "Final Amount",
@@ -2854,29 +2533,23 @@ money(amount+gst),
 }
 
 
-/* SIP */
-
 function calculateSIP(){
 
-const monthly=
-parseFloat(
+const monthly=parseFloat(
 document.getElementById("amount").value
 );
 
-const annual=
-parseFloat(
+const annual=parseFloat(
 document.getElementById("rate").value
 );
 
-const years=
-parseFloat(
+const years=parseFloat(
 document.getElementById("years").value
 );
 
 if(!(monthly>0&&annual>=0&&years>0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
@@ -2895,15 +2568,12 @@ const r=annual/1200;
 
 future=
 monthly*
-(
-(Math.pow(1+r,months)-1)/r
-)*
+((Math.pow(1+r,months)-1)/r)*
 (1+r);
 
 }
 
-const invested=
-monthly*months;
+const invested=monthly*months;
 
 result(
 "Estimated Value",
@@ -2918,38 +2588,29 @@ money(future),
 }
 
 
-/* FD */
-
 function calculateFD(){
 
-const p=
-parseFloat(
+const p=parseFloat(
 document.getElementById("amount").value
 );
 
-const rateValue=
-parseFloat(
+const rate=parseFloat(
 document.getElementById("rate").value
 );
 
-const years=
-parseFloat(
+const years=parseFloat(
 document.getElementById("years").value
 );
 
-if(!(p>0&&rateValue>=0&&years>0)){
+if(!(p>0&&rate>=0&&years>0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
 const maturity=
-p*Math.pow(
-1+rateValue/100,
-years
-);
+p*Math.pow(1+rate/100,years);
 
 result(
 "Maturity Amount",
@@ -2957,31 +2618,26 @@ money(maturity),
 [
 ["Deposit",money(p)],
 ["Interest",money(maturity-p)],
-["Rate",rateValue+"%"]
+["Rate",rate+"%"]
 ]
 );
 
 }
 
 
-/* PERCENTAGE */
-
 function calculatePercentage(){
 
-const amount=
-parseFloat(
+const amount=parseFloat(
 document.getElementById("amount").value
 );
 
-const rate=
-parseFloat(
+const rate=parseFloat(
 document.getElementById("rate").value
 );
 
 if(isNaN(amount)||isNaN(rate)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
@@ -2998,30 +2654,24 @@ money(amount*rate/100),
 }
 
 
-/* DISCOUNT */
-
 function calculateDiscount(){
 
-const price=
-parseFloat(
+const price=parseFloat(
 document.getElementById("amount").value
 );
 
-const discount=
-parseFloat(
+const discount=parseFloat(
 document.getElementById("rate").value
 );
 
 if(!(price>=0&&discount>=0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
-const saving=
-price*discount/100;
+const saving=price*discount/100;
 
 result(
 "Final Price",
@@ -3036,32 +2686,25 @@ money(price-saving),
 }
 
 
-/* PROFIT */
-
 function calculateProfit(){
 
-const cost=
-parseFloat(
+const cost=parseFloat(
 document.getElementById("amount").value
 );
 
-const sale=
-parseFloat(
+const sale=parseFloat(
 document.getElementById("rate").value
 );
 
 if(!(cost>0&&sale>=0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
 const profit=sale-cost;
-
-const margin=
-profit/cost*100;
+const margin=profit/cost*100;
 
 result(
 profit>=0?"Profit":"Loss",
@@ -3076,38 +2719,29 @@ money(Math.abs(profit)),
 }
 
 
-/* FUEL */
-
 function calculateFuel(){
 
-const distance=
-parseFloat(
+const distance=parseFloat(
 document.getElementById("amount").value
 );
 
-const mileage=
-parseFloat(
+const mileage=parseFloat(
 document.getElementById("rate").value
 );
 
-const price=
-parseFloat(
+const price=parseFloat(
 document.getElementById("years").value
 );
 
 if(!(distance>0&&mileage>0&&price>0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
-const litres=
-distance/mileage;
-
-const cost=
-litres*price;
+const litres=distance/mileage;
+const cost=litres*price;
 
 result(
 "Estimated Fuel Cost",
@@ -3122,36 +2756,29 @@ money(cost),
 }
 
 
-/* AGE */
-
 function calculateAge(){
 
 const value=
 document.getElementById("dob").value;
 
 const dob=new Date(value);
-
 const today=new Date();
 
 if(!value||isNaN(dob)||dob>today){
 
 alert("Please select a valid date.");
-
 return;
 
 }
 
 let years=
-today.getFullYear()-
-dob.getFullYear();
+today.getFullYear()-dob.getFullYear();
 
 let months=
-today.getMonth()-
-dob.getMonth();
+today.getMonth()-dob.getMonth();
 
 let days=
-today.getDate()-
-dob.getDate();
+today.getDate()-dob.getDate();
 
 if(days<0){
 
@@ -3168,7 +2795,6 @@ today.getMonth(),
 if(months<0){
 
 years--;
-
 months+=12;
 
 }
@@ -3186,33 +2812,25 @@ years+" Years",
 }
 
 
-/* DATE */
-
 function calculateDate(){
 
-const a=
-new Date(
+const a=new Date(
 document.getElementById("date1").value
 );
 
-const b=
-new Date(
+const b=new Date(
 document.getElementById("date2").value
 );
 
 if(isNaN(a)||isNaN(b)){
 
 alert("Please select both dates.");
-
 return;
 
 }
 
 const days=
-Math.round(
-Math.abs(b-a)/
-86400000
-);
+Math.round(Math.abs(b-a)/86400000);
 
 result(
 "Difference",
@@ -3226,39 +2844,29 @@ days+" Days",
 }
 
 
-/* INFLATION */
-
 function calculateInflation(){
 
-const amount=
-parseFloat(
+const amount=parseFloat(
 document.getElementById("amount").value
 );
 
-const rate=
-parseFloat(
+const rate=parseFloat(
 document.getElementById("rate").value
 );
 
-const years=
-parseFloat(
+const years=parseFloat(
 document.getElementById("years").value
 );
 
 if(!(amount>0&&rate>=0&&years>0)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
 
 const future=
-amount*
-Math.pow(
-1+rate/100,
-years
-);
+amount*Math.pow(1+rate/100,years);
 
 result(
 "Future Amount",
@@ -3273,24 +2881,19 @@ money(future),
 }
 
 
-/* SALARY */
-
 function calculateSalary(){
 
-const salary=
-parseFloat(
+const salary=parseFloat(
 document.getElementById("amount").value
 );
 
-const deduction=
-parseFloat(
+const deduction=parseFloat(
 document.getElementById("rate").value
 );
 
 if(!(salary>0&&deduction>=0&&deduction<=100)){
 
 alert("Please enter valid values.");
-
 return;
 
 }
@@ -3314,27 +2917,16 @@ money(takeHome/12),
 }
 
 
-/* QR */
-
-function openQRPage(){
-
-showPage("qrPage");
-
-}
-
-
 function generateQR(){
 
 const text=
-document
-.getElementById("qrText")
+document.getElementById("qrText")
 .value
 .trim();
 
 if(!text){
 
 alert("Please enter text or URL.");
-
 return;
 
 }
@@ -3350,8 +2942,7 @@ output,
 text:text,
 width:220,
 height:220,
-correctLevel:
-QRCode.CorrectLevel.H
+correctLevel:QRCode.CorrectLevel.H
 }
 );
 
@@ -3361,50 +2952,37 @@ QRCode.CorrectLevel.H
 function downloadQR(){
 
 const image=
-document.querySelector(
-"#qrOutput img"
-);
+document.querySelector("#qrOutput img");
 
 if(!image){
 
 alert("Generate the QR code first.");
-
 return;
 
 }
 
-const link=
-document.createElement("a");
+const link=document.createElement("a");
 
 link.href=image.src;
-
-link.download=
-"india-smart-tools-qr.png";
+link.download="india-smart-tools-qr.png";
 
 link.click();
 
 }
 
 
-/* GUIDE CONTENT */
-
 const guides={
-
 
 emiGuide:`
 
-<h1>
-How EMI Is Calculated
-</h1>
+<h1>How EMI Is Calculated</h1>
 
 <p>
 EMI stands for Equated Monthly Instalment. It is the regular
 amount paid by a borrower toward a loan.
 </p>
 
-<h2>
-What determines EMI?
-</h2>
+<h2>What determines EMI?</h2>
 
 <p>
 The three main factors are loan amount, interest rate and
@@ -3422,42 +3000,31 @@ total interest.</li>
 
 </ul>
 
-<h2>
-Simple Example
-</h2>
+<h2>Simple Example</h2>
 
 <p>
 Suppose a borrower takes a loan of ₹5,00,000 at an assumed
-annual interest rate of 10% for five years. The EMI calculator
-can estimate the monthly payment and total interest.
+annual interest rate of 10% for five years.
 </p>
 
-<h2>
-Important Note
-</h2>
+<h2>Important Note</h2>
 
 <p>
 Actual bank calculations can differ because of fees,
 rounding, interest calculation methods and other terms.
 </p>
-
 `,
-
 
 gstGuide:`
 
-<h1>
-GST Explained for Beginners
-</h1>
+<h1>GST Explained for Beginners</h1>
 
 <p>
 GST is an indirect tax applied to many goods and services
 in India.
 </p>
 
-<h2>
-Basic GST Calculation
-</h2>
+<h2>Basic GST Calculation</h2>
 
 <p>
 A simple calculation starts with the taxable amount and the
@@ -3470,83 +3037,52 @@ GST rate is 18%, the GST amount would be ₹1,800 and the
 total would be ₹11,800.
 </p>
 
-<h2>
-GST Rates</h2>
-
 <p>
-Different goods and services can have different tax treatment.
 Always verify the current applicable rate from an official
 source before making a tax decision.
 </p>
-
 `,
-
 
 sipGuide:`
 
-<h1>
-SIP Basics for Beginners
-</h1>
+<h1>SIP Basics for Beginners</h1>
 
 <p>
 A Systematic Investment Plan allows an investor to invest
 a fixed amount at regular intervals in a mutual fund scheme.
 </p>
 
-<h2>
-How SIP Works
-</h2>
+<h2>How SIP Works</h2>
 
 <p>
 Instead of investing a large amount at once, an investor can
 invest a fixed amount regularly.
 </p>
 
-<h2>
-Compounding
-</h2>
+<h2>Compounding</h2>
 
 <p>
-Over long periods, returns can potentially compound. However,
-market-linked investments do not provide guaranteed returns.
+Over long periods, returns can potentially compound.
+Market-linked investments do not provide guaranteed returns.
 </p>
-
-<h2>
-Use the Calculator
-</h2>
-
-<p>
-Our SIP calculator allows you to enter a monthly investment,
-assumed annual return and investment period to estimate a
-future value.
-</p>
-
 `,
-
 
 fdGuide:`
 
-<h1>
-Fixed Deposit Basics
-</h1>
+<h1>Fixed Deposit Basics</h1>
 
 <p>
 A fixed deposit allows money to be placed with a financial
 institution for a specified period at a stated interest rate.
 </p>
 
-<h2>
-What affects maturity?
-</h2>
+<h2>What affects maturity?</h2>
 
 <ul>
 
 <li>Deposit amount</li>
-
 <li>Interest rate</li>
-
 <li>Deposit period</li>
-
 <li>Compounding method</li>
 
 </ul>
@@ -3555,24 +3091,18 @@ What affects maturity?
 Different institutions may use different terms and rates.
 Always check the current official terms before investing.
 </p>
-
 `,
-
 
 profitGuide:`
 
-<h1>
-Understanding Profit Margin
-</h1>
+<h1>Understanding Profit Margin</h1>
 
 <p>
 Profit is generally the difference between selling price and
 cost.
 </p>
 
-<h2>
-Simple Example
-</h2>
+<h2>Simple Example</h2>
 
 <p>
 If an item costs ₹500 and is sold for ₹700, the profit is
@@ -3580,35 +3110,21 @@ If an item costs ₹500 and is sold for ₹700, the profit is
 </p>
 
 <p>
-Profit margin is a percentage that helps explain how much
-profit is generated relative to sales.
+Profit margin is a percentage that helps explain business
+profitability.
 </p>
-
-<h2>
-Why It Matters</h2>
-
-<p>
-Businesses can use profit and margin calculations to
-understand pricing and business performance.
-</p>
-
 `,
-
 
 fuelGuide:`
 
-<h1>
-How Fuel Cost Is Calculated
-</h1>
+<h1>How Fuel Cost Is Calculated</h1>
 
 <p>
 Vehicle fuel cost can be estimated using distance, mileage
 and fuel price.
 </p>
 
-<h2>
-Basic Formula
-</h2>
+<h2>Basic Formula</h2>
 
 <p>
 Fuel required = Distance ÷ Mileage.
@@ -3618,17 +3134,12 @@ Fuel required = Distance ÷ Mileage.
 Estimated fuel cost = Fuel required × Fuel price.
 </p>
 
-<h2>
-Example
-</h2>
+<h2>Example</h2>
 
 <p>
 For a 300 KM trip with a vehicle mileage of 15 KM/L,
 approximately 20 litres of fuel would be required.
-If fuel costs ₹100 per litre, the estimated fuel cost would
-be ₹2,000.
 </p>
-
 `
 
 };
@@ -3636,9 +3147,7 @@ be ₹2,000.
 
 function showGuide(name){
 
-document
-.getElementById("guideContent")
-.innerHTML=
+document.getElementById("guideContent").innerHTML=
 guides[name];
 
 showPage("guidePage");
@@ -3646,12 +3155,9 @@ showPage("guidePage");
 }
 
 
-/* FAQ */
-
 function toggleFAQ(button){
 
-const item=
-button.parentElement;
+const item=button.parentElement;
 
 item.classList.toggle("open");
 
@@ -3666,51 +3172,28 @@ item.classList.contains("open")
 }
 
 
-/* CONTACT */
-
 function sendMessage(){
 
 const name=
-document
-.getElementById("contactName")
-.value
-.trim();
+document.getElementById("contactName").value.trim();
 
 const email=
-document
-.getElementById("contactEmail")
-.value
-.trim();
+document.getElementById("contactEmail").value.trim();
 
 const message=
-document
-.getElementById("contactMessage")
-.value
-.trim();
+document.getElementById("contactMessage").value.trim();
 
 if(!name||!email||!message){
 
-alert(
-"Please fill all fields."
-);
-
+alert("Please fill all fields.");
 return;
 
 }
 
-
-/*
-Replace this email with
-your real business email.
-*/
-
-const destination=
-"contact@yourdomain.com";
+const destination="contact@yourdomain.com";
 
 const subject=
-encodeURIComponent(
-"India Smart Tools Contact"
-);
+encodeURIComponent("India Smart Tools Contact");
 
 const body=
 encodeURIComponent(
@@ -3720,17 +3203,12 @@ encodeURIComponent(
 );
 
 window.location.href=
-"mailto:"+
-destination+
-"?subject="+
-subject+
-"&body="+
-body;
+"mailto:"+destination+
+"?subject="+subject+
+"&body="+body;
 
 }
 
-
-/* START */
 
 document.addEventListener(
 "DOMContentLoaded",
